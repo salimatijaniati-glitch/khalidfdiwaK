@@ -1,0 +1,139 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+}
+h1 {
+    text-align: center;
+    color: #ffe600;
+    margin-top: 40px;
+    font-weight: 900;
+    text-shadow: 0 0 8px #ffd700;
+    letter-spacing: 2px;
+}
+
+/* Table Styles */
+table {
+    width: 90%;
+    max-width: 1200px;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    overflow: hidden;
+    backdrop-filter: blur(6px);
+}
+th, td {
+    padding: 14px 20px;
+    text-align: left;
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+th {
+    background: rgba(255, 255, 255, 0.25);
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #ffe600;
+}
+tbody tr:hover {
+    background-color: rgba(255, 230, 0, 0.15);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Counters and Notifications */
+.counter {
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.counter span {
+    font-weight: 900;
+    color: #ffe600;
+    text-shadow: 0 0 6px #ffd700;
+}
+
+/* Date Filter */
+.date-filter {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.date-filter input[type="date"] {
+    padding: 10px 14px;
+    margin: 0 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.25);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+.date-filter input[type="date"]:focus {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.date-filter button {
+    padding: 10px 24px;
+    font-size: 16px;
+    background: #ffe600;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(255, 230, 0, 0.5);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.date-filter button:hover {
+    background-color: #f9d800;
+    color: #000;
+    box-shadow: 0 6px 20px rgba(255, 230, 0, 0.8);
+}
+
+/* Money Effect */
+@keyframes money-effect {
+    0% { color: #ffe600; transform: scale(1); }
+    50% { color: #fff700; transform: scale(1.5); text-shadow: 0 0 8px #fff700; }
+    100% { color: #ffe600; transform: scale(1); }
+}
+.money-effect {
+    animation: money-effect 1.5s ease-in-out;
+}
+
+/* Dropdown Banner */
+@keyframes dropdown {
+    0% { top: -50px; opacity: 0; }
+    100% { top: 0; opacity: 1; }
+}
+.dropdown-banner {
+    position: fixed;
+    top: -50px;
+    left: 0;
+    right: 0;
+    background-color: #ffe600;
+    color: #333;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 20px;
+    font-weight: 700;
+    display: none;
+    z-index: 1000;
+    animation: dropdown 0.5s forwards;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    letter-spacing: 1px;
+}
